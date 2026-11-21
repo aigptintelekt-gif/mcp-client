@@ -1,0 +1,18 @@
+{
+  "client_id": "https://aigptintelekt-gif.github.io/mcp-client/openclaw-client.json",
+  "client_name": "OpenClaw",
+  "client_uri": "https://openclaw.ai",
+  "redirect_uris": [
+    "http://127.0.0.1:8989/oauth/callback",
+    "http://localhost:8989/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp:generate"
+}
