@@ -6,13 +6,8 @@
     "http://127.0.0.1:8989/oauth/callback",
     "http://localhost:8989/oauth/callback"
   ],
-  "grant_types": [
-    "authorization_code",
-    "refresh_token"
-  ],
-  "response_types": [
-    "code"
-  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
   "token_endpoint_auth_method": "none",
-  "scope": "mcp:generate"
+  "scope": "mcp.agent mcp.assets mcp.generate offline_access"
 }
